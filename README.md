@@ -1,5 +1,19 @@
 ## Hi there 👋
-# welcome to my Github account
+
+🔭 I'm a Chemical Engineering graduate transitioning into Backend Development.
+
+💻 Currently building RESTful APIs using C# and Python.
+
+🌱 Learning and improving my skills in:
+- ASP.NET Core
+- FastAPI
+- Linux
+- Backend Architecture
+- API Design
+
+🚀 Planning to dive into GraphQL and modern API technologies.
+
+📚 I enjoy learning new technologies and turning ideas into practical solutions.
 <!--
 **Cod3Talk3r/Cod3Talk3r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
