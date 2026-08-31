@@ -10,6 +10,8 @@
 - Linux
 - Backend Architecture
 - API Design
+- Django
+- PostgreSQL
 
 🚀 Planning to dive into Django, GraphQL and modern API technologies.
 
