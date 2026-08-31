@@ -11,7 +11,7 @@
 - Backend Architecture
 - API Design
 
-🚀 Planning to dive into GraphQL and modern API technologies.
+🚀 Planning to dive into Django, GraphQL and modern API technologies.
 
 📚 I enjoy learning new technologies and turning ideas into practical solutions.
 <!--
